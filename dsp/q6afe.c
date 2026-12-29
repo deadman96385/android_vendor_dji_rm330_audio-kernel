@@ -510,6 +510,7 @@ static int32_t afe_callback(struct apr_client_data *data, void *priv)
  *
  * Returns RX/TX type on success or -EINVAL on failure.
  */
+#line 553
 int afe_get_port_type(u16 port_id)
 {
 	int ret;
